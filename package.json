@@ -1,12 +1,12 @@
 {
-  "name": "dsh-loop-guard",
+  "name": "dsh-stream-loop-guard",
   "version": "0.1.1",
   "description": "Host-level stream-frame loop detection gate for DSH agents — detects and cancels repetitive text output loops",
   "main": "index.cjs",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dearbld/dsh-loop-guard.git"
+    "url": "git+https://github.com/dearbld/dsh-stream-loop-guard.git"
   },
   "keywords": ["dsh", "cordis", "plugin", "loop-detection", "agent", "stream", "guard"],
   "engines": { "node": ">=18" },

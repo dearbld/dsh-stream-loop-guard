@@ -1,5 +1,5 @@
 "use strict";
-// dsh-loop-guard — host-level stream-frame loop detection gate for DSH agents.
+// dsh-stream-loop-guard — host-level stream-frame loop detection gate for DSH agents.
 //
 // Monitors agent/assistant-stream frames globally; detects "same-unit consecutive
 // repetition loops" in text output and cancels the offending attempt.
@@ -61,7 +61,7 @@ function detectLoop(text) {
 }
 
 module.exports = {
-	name: "dsh-loop-guard",
+	name: "dsh-stream-loop-guard",
 	// Test hooks (direct invocation of detection logic):
 	_detectLoop: detectLoop,
 	_stats: stats,

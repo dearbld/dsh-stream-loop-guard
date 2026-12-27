@@ -1,4 +1,4 @@
-# dsh-loop-guard
+# dsh-stream-loop-guard
 
 Host-level stream-frame loop detection gate for [DSH](https://github.com/deepseek-ai/dsh) agents.
 
@@ -21,13 +21,13 @@ This complements [dsh-loop-breaker](https://github.com/dearbld/dsh-loop-breaker)
 ## Install
 
 ```bash
-dsh plugin --profile web add dsh-loop-guard
+dsh plugin --profile web add dsh-stream-loop-guard
 ```
 
 Or add to your profile's `package.json` dependencies:
 
 ```json
-{ "dependencies": { "dsh-loop-guard": "^0.1.1" } }
+{ "dependencies": { "dsh-stream-loop-guard": "^0.1.1" } }
 ```
 
 ## Configuration
