@@ -1,0 +1,7 @@
+# Bundle mount declaration for dsh-stream-loop-guard.
+# The DSH plugin loader applies this insert when the package is listed in the
+# profile's bundles. No configuration is required here; the only runtime option
+# is the LOOP_GUARD_OFF environment variable (see README).
+- insert:
+    - id: dsh-stream-loop-guard
+      name: "dsh-stream-loop-guard"

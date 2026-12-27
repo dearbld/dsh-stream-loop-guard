@@ -10,7 +10,12 @@
   },
   "keywords": ["dsh", "cordis", "plugin", "loop-detection", "agent", "stream", "guard"],
   "engines": { "node": ">=18" },
-  "files": ["index.cjs", "README.md", "LICENSE"],
+  "files": ["index.cjs", "cordis.patch.yml", "README.md", "LICENSE"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
   "peerDependencies": {
     "@deepseek-ai/dsh": ">=0.1.0"
   }
